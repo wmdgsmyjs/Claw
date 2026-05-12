@@ -1,0 +1,8 @@
+.openclaw/
+openclaw.json
+auth-profiles.json
+auth-state.json
+*.log
+*.bak
+*.env
+node_modules/
