@@ -15,14 +15,9 @@ npx -y @tencent-weixin/openclaw-weixin-cli@latest install || true
 
 echo "Configuring Gateway..."
 openclaw config set gateway.mode local
-openclaw gateway install
-openclaw gateway start
 
 echo "Configure DeepSeek API key..."
 openclaw models auth login --provider deepseek --set-default
-
-echo "Restarting Gateway..."
-openclaw gateway restart
 
 echo "Login Weixin channel..."
 openclaw channels login --channel openclaw-weixin
